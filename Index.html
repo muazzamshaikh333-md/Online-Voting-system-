@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Voting System</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="login-box" id="loginBox">
+
+        <h1><i class="fa-solid fa-vote-yea"></i> Online Voting System</h1>
+
+        <p>Secure Digital Voting Portal</p>
+
+        <input type="text"
+        id="voterId"
+        placeholder="Enter Voter ID">
+
+        <button onclick="login()">
+            Login
+        </button>
+
+    </div>
+
+    <div class="voting-box hidden" id="votingBox">
+
+        <h2>Cast Your Vote</h2>
+
+        <div class="candidate">
+
+            <div class="left">
+
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Bharatiya_Janata_Party_logo.svg/512px-Bharatiya_Janata_Party_logo.svg.png">
+
+                <div>
+
+                    <h3>BJP</h3>
+
+                    <p>Bharatiya Janata Party</p>
+
+                </div>
+
+            </div>
+
+            <button onclick="vote(0)">
+                Vote
+            </button>
+
+        </div>
+
+        <div class="candidate">
+
+            <div class="left">
+
+                <img src="https://upload.wikimedia.org/wikipedia/commons/4/45/Indian_National_Congress_hand_logo.svg">
+
+                <div>
+
+                    <h3>Congress</h3>
+
+                    <p>Indian National Congress</p>
+
+                </div>
+
+            </div>
+
+            <button onclick="vote(1)">
+                Vote
+            </button>
+
+        </div>
+
+        <div class="candidate">
+
+            <div class="left">
+
+                <img src="https://upload.wikimedia.org/wikipedia/en/5/5e/NCP-SP_Logo.png">
+
+                <div>
+
+                    <h3>Rashtrawadi</h3>
+
+                    <p>Nationalist Congress Party</p>
+
+                </div>
+
+            </div>
+
+            <button onclick="vote(2)">
+                Vote
+            </button>
+
+        </div>
+
+        <h2 class="result-title">
+            Live Result
+        </h2>
+
+        <div class="result">
+
+            <span>BJP</span>
+
+            <span id="vote0">0</span>
+
+            <div class="progress">
+
+                <div id="bar0" class="bar"></div>
+
+            </div>
+
+        </div>
+
+        <div class="result">
+
+            <span>Congress</span>
+
+            <span id="vote1">0</span>
+
+            <div class="progress">
+
+                <div id="bar1" class="bar"></div>
+
+            </div>
+
+        </div>
+
+        <div class="result">
+
+            <span>Rashtrawadi</span>
+
+            <span id="vote2">0</span>
+
+            <div class="progress">
+
+                <div id="bar2" class="bar"></div>
+
+            </div>
+
+        </div>
+
+        <div id="winner" class="winner">
+
+            Winner Will Be Displayed Here
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
